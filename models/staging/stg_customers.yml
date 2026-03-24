@@ -1,0 +1,8 @@
+version: 2
+
+# Contient la liste des modèles documentés
+models:
+    - name: stg_customers             # nom du modèle, correspondant au fichier SQL
+      columns:
+        - name: customer_id           # nom des colonnes du modèle
+        - name: customer_name

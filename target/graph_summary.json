@@ -1,0 +1,1 @@
+{"_invocation_id": "6c733a62-9fdb-41d8-b4b1-7dbcc615eb0c", "linked": {"0": {"name": "source.dbt_projet.my_dbt_db.raw_customers", "type": "source", "succ": [3]}, "1": {"name": "source.dbt_projet.my_dbt_db.raw_orders", "type": "source", "succ": [2]}, "2": {"name": "model.dbt_projet.stg_orders", "type": "model"}, "3": {"name": "model.dbt_projet.stg_customers", "type": "model"}}}
