@@ -5,7 +5,7 @@ models:
       columns:
         - name: order_id
         - name: customer_id
-        - name: date
+        - name: order_date
         - name: store_id
         - name: subtotal
         - name: tax_paid
