@@ -3,11 +3,14 @@ version: 2
 # Contient la liste des modèles documentés
 models:
     - name: stg_customers             # nom du modèle, correspondant au fichier SQL
+      description: Customer data with basic cleaning and transformation applied, one row per customer.
       columns:
         - name: customer_id           # nom des colonnes du modèle
+          description: The unique key for each customer.
           tests:
             - not_null
             - unique
         - name: customer_name
+          description: The full name of the customer.
           tests:
             - not_null

@@ -2,23 +2,31 @@ version: 2
 
 models:
     - name: stg_orders
+      description: Order data with basic cleaning and transformation applied.
       columns:
         - name: order_id
+          description: The unique key for each order.
           tests:
             - not_null
             - unique
         - name: customer_id
+          description: The unique key for each customer.
           tests:
             - not_null
             - relationships:
                 field: customer_id
                 to: ref('stg_customers')
         - name: order_date
+          description: The date of each order.
           tests:
             - not_null
         - name: store_id
+          description: "{{ doc('store_id_description')}}"
           tests:
             - not_null
         - name: subtotal
+          description: The subtotal for each order.
         - name: tax_paid
+          description: The tax paid for each order.
         - name: order_total
+          description: The total amount for each order.
