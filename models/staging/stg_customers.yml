@@ -5,4 +5,9 @@ models:
     - name: stg_customers             # nom du modèle, correspondant au fichier SQL
       columns:
         - name: customer_id           # nom des colonnes du modèle
+          tests:
+            - not_null
+            - unique
         - name: customer_name
+          tests:
+            - not_null
